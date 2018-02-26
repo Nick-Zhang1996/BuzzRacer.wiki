@@ -13,7 +13,9 @@ Wiring
 * Pin 5 connected to Servo
 * Arduino connected to Odroid via Serial
 * Wifi module connected to Odroid
-* ...
+* Battery connected to ESC and stepper
+* Stepper connected to Odroid
+* Power from Arduino connected to Servo
 
 ## Software 
 
