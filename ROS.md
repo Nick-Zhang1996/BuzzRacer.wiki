@@ -4,13 +4,13 @@ ROS is a widely used framework for robotics. The important part about ROS is tha
 
 ## Our nodes
 
-* drive_node - runs on the Arduino. Subscribes to throttle and steer_angle and converts the signal to PWM
-* image_processor - takes images from image_raw and converts them to OpenCV images
+* **drive_node** - runs on the Arduino. Subscribes to throttle and steer_angle and converts the signal to PWM
+* **image_processor** - takes images from image_raw and converts them to OpenCV images
 
 ## Our topics
 
-* /throttle - Accepts values between -1 (reverse), 0 (stopped) and 1 (forward)
+* **/throttle** - Accepts values between -1 (reverse), 0 (stopped) and 1 (forward)
 
-* /steer_angle - Accepts values between -1 (left), 0 (straight) and 1 (right)
+* **/steer_angle** - Accepts values between -1 (left), 0 (straight) and 1 (right)
 
-* /image_raw - Raw images from camera 
+* **/image_raw** - Raw images from camera 
