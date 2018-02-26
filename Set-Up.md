@@ -16,6 +16,7 @@ Wiring
 * Battery connected to ESC and stepper
 * Stepper connected to Odroid
 * Power from Arduino connected to Servo
+* Camera connected to Odroid via USB
 
 ## Software 
 
