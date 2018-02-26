@@ -5,5 +5,7 @@ ROS is a widely used framework for robotics. The important part about ROS is tha
 ## Our topics
 
 /throttle - Accepts values between -1 (reverse), 0 (stopped) and 1 (forward)
+
 /steer_angle - Accepts values between -1 (left), 0 (straight) and 1 (right)
+
 /image_raw - Raw images from camera 
