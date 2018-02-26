@@ -3,7 +3,7 @@
 Car Components
 * Battery
 * Odroid XU4
-* Ardunio Nano
+* Arduino Nano
 * ESC 
 * Steering Servo
 * Stepper
