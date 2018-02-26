@@ -8,6 +8,13 @@ Car Components
 * Steering Servo
 * Stepper
 
+Wiring
+* Pin 3 connected to ESC
+* Pin 5 connected to Servo
+* Arduino connected to Odroid via Serial
+* Wifi module connected to Odroid
+* ...
+
 ## Software 
 
 To start everything up run the following commands in terminal:
