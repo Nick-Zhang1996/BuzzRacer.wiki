@@ -22,4 +22,5 @@ Wiring
 
 To start everything up run the following commands in terminal:
 1) `roscore`
+2) Initialize rosserial
 2) Use `rqt` -> Plugins -> Topics -> Message Publisher to change values manually
