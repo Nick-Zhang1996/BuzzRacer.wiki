@@ -1,1 +1,10 @@
-Welcome to the RC-VIP wiki!
+Welcome to the wiki page for VIP RC team.
+
+We are a subteam of VIP team: "[Active Safety for Autonomous and Semi-Autonomous Vehicles](http://www.vip.gatech.edu/teams/active-safety-autonomous-and-semi-autonomous-vehicles)" led by Dr. Tsiotras.
+
+The team was founded Fall 2017 with the goal of designing a super-compact autonomous vehicle with only onboard computing resources. 
+
+We are currently constructing prototype cars and designing related software. The size of the car is around 1/28, around the size of an iPhone. 
+
+Hardware wise, we have a single board computer (Odroid XU4 / Raspberry Pi 3 / NVDIA Jetson TX2) for the heavy-lifting like vision, and an Arduino Nano for low level interfacing with ESC(electrical speed controller), Steering Servo, and various sensors (encoder, IMU, battery). We currently use standard hobby servos and ESCs for physically controlling the car. The car currently only have a camera for input, but development for more sensors are under way. 
+
