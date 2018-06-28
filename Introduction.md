@@ -10,5 +10,5 @@ Hardware wise, we have a single board computer (Odroid XU4 / Raspberry Pi 3 / NV
 
 Here's our first successful lap with the 1st prototype car [video link](https://youtube.com/edit?o=U&video_id=9B2OcMMGKPY)
 
-
+Since this wiki is under development, information may not be very organized. Look through the listed pages to see if any of them answers your question. If not, feel free to contact one of current team members.
 
