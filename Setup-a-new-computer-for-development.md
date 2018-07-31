@@ -26,9 +26,7 @@ We're using Kinetic.
 
 [Ubuntu install of ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
-
-
-[http://wiki.ros.org/kinetic/Installation](Link for all OSs)
+[Link for all OSs](http://wiki.ros.org/kinetic/Installation)
 
 ### Install Catkin Tools
 Some CMU grads tell me it's newer, better than `catkin_build`. I don't really see much difference. It does build different packages in isolation, and supposedly have some optimization. See [here](http://catkin-tools.readthedocs.io/en/latest/installing.html) for install guide. It's not too different from `catkin_build` in ROS official tutorial. 
