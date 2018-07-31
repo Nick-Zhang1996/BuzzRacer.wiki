@@ -1,4 +1,6 @@
-Thank you for your involvement in this project. In order to gain hand-on experience and knowledge from your involvement, you need to do actual work and contribute to the project. Doing so requires certain skills and knowledge. This page contains knowledge / skills that would be either necessary or helpful. Don't worry too much if you can't do everything in your list. Consider it  a read list and road map. The topics are separated into majors, but feel free to ``tresspass into others' territory''. Also, feel free to edit this page and add skills you believe to be helpful.
+Thank you for your involvement in this project. Contributing to an on-going engineering project is a great way to gain hands-on experience and knowledge. Doing so requires some learning. This page contains some knowledge / skills that would be help you succeed in the program. Don't worry too much if you can't do everything in your list yet. Consider it a read list and road map. The topics are separated into majors, but feel free to ``tresspass into others' territory''. Also, feel free to edit this page and add skills you believe to be helpful.
+
+![It's more of a guideline](https://c2.staticflickr.com/2/1840/28827057847_99033c7f9a_o.png)
 
 ### Basic Skills
 I put this section first because it contains basic skillsets that every engineer should master.
@@ -40,3 +42,6 @@ Everyone should...
 - Have reasonable knowledge/experience in, or be interested in learning CNN, SVM, and other AI technologies
 - Have a basic understanding in Serial, I2c, SPI, and other low-level communication protocols
 - Know how to analyze performance of an algorithm and optimize code accordingly, if applicable
+
+Again, don't panic if you don't understand everything in your list, baby steps, you'll get there! :)
+![Baby Steps!](https://c1.staticflickr.com/1/935/41954748280_57dd345186_o.png)
