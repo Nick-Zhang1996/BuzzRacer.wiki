@@ -23,8 +23,11 @@ Justify your $500 graphics cards today! Sadly you're on your own with this, but 
 ### Install ROS
 We're using Kinetic.
 
+
 [Ubuntu install of ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
---
+
+
+
 [http://wiki.ros.org/kinetic/Installation](Link for all OSs)
 
 ### Install Catkin Tools
