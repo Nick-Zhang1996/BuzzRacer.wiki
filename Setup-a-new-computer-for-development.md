@@ -40,4 +40,13 @@ We each have a branch. Don't make tons of branches, and don't push to others' br
 Build the project with `catkin build rc_vip`  Does it work? It most likely will not because I've certainly missed something out. Google your error message and fix things accordingly. If there's something missing in this list, don't forget to come back and add it in here. Good Luck! 
 
 
+### Some additional notes
+The project is configured to generate firmware for Arduino. You may upload firmware to arduino within catkin tools by involking a script in the base folder of this repo `uploadToArduino.sh`. However, this method can cause problems to users not familiar with the process. If you wish to disable it, go to `CMakelist.txt` in BASE folder and comment out sections about Arduino firmware.
 
+If you wish to use it. There are couple of things you need to keep in mind:
+
+- This method cannot program through a programmer, at least I haven't tested it. If you're programming through ICSP header. I recommend 
+    1. Make libraries with `rosrun rosserial_arduino make_libraries.py ./` in the Arduino library folder (you may not need to do this if you did not modify messages)
+    2. Copy `firmware/arduino_main.cpp` to some location with `.ino` extension and open it with Arduino IDE
+    3. Upload using programmer. If you don't know how to do this, Google.
+- If you modify msg or srv files you need to generate libraries for rosserial_arduino first because there's a bug with catkin tools handling dependencies within a package correctly. Follow the instructions in `CMakelist.txt`, located around the section for Arduino.
