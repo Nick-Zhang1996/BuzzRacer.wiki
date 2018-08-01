@@ -21,9 +21,56 @@ We are currently constructing prototype cars and designing related software. The
 
 Hardware wise, we are using a single board computer (Odroid XU4 / Raspberry Pi 3 / NVDIA Jetson TX2) for the heavy-lifting like vision, and an Arduino Nano for low level interfacing with ESC(electrical speed controller), Steering Servo, and various sensors (encoder, IMU, battery). We currently use standard hobby servos and ESCs (starting v0.2 PCB we have an onboard speed controller) for physically controlling the car. The car currently has a camera, an IMU, and a battery voltage sensor as input. Development for more sensors are under way. 
 
+We've constructed several prototype cars, and they'll be briefly discussed here
+
+#### First prototype
+Chassis: 
+
+- Kyosho Mini-z Overland
+
+
+Electronics:
+
+- Odroid XU4
+- Servo controller board is replaced with one retrieved from a 9g hobby servo
+- ESC is aftermarket hobby ESC
+
+Control Algorithm:
+
+- Pure pursuit
+
+Main Drawbacks:
+
+- Messy, doesn't look like a ''finished'' product
+- Suspension too soft, ended up disabling it
 
 Here's our first successful lap with the 1st prototype car [video link](https://youtube.com/edit?o=U&video_id=9B2OcMMGKPY)
 
+(add pic here)
+
+#### 2nd Car (In Progress)
+Addressing the drawbacks of the 1st prototype. We want something with lower CG, no propriatory electronics, and less useless bulky parts (centerpiece on Miniz Overland was designed around battery holder and Kyosho electronics, none of which we use). We bought two Atomic AMZ 4WD chassis. Development for this car has not finish yet.
+
+
+#### Nick's TB04
+This isn't really an official one. I put Same electronics on a Tamiya TB04 pro to help test code. Some software development was done with this car. If you see wheelbase / trackwidth that doesn't match our car's normal dimension, it's probably referring to this car. It's a 1/10.
+
+Chassis:
+
+- Tamiya TB04 Pro
+
+Electronics:
+
+- Odroid XU4
+- PCB V0.1 (includes power module, Arduino Nano, and an MPU6050)
+- Hobby Servo and ESC
+
+(pic here)
+
+#### Car V1
+In Summer 2018 I started designing a car from ground up with the belief that by making everything ourselves we can fully customize the car to our specific need. There are several lessons learned from previous cars:
+
+- 
 
 ### How we organize our work
 Resources are scattered around three places: 
