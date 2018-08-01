@@ -70,7 +70,51 @@ Electronics:
 #### Car V1
 In Summer 2018 I started designing a car from ground up with the belief that by making everything ourselves we can fully customize the car to our specific need. There are several lessons learned from previous cars:
 
-- 
+- USB cameras are too large to fit inside any car body. USB connectors are also too large. 
+- Using multiple breakout boards as modules make the car look messy
+- Odroid is too large to fit in any body
+- The list is shorter than I expected
+
+We have four SOB platforms that are candidates for this project: RPi 3B, RPi CM3, Odroid XU4, and NVDIA Jetson TX2.
+
+Odroid has been our choice and serves us well. It's a good balance between power, peripheral, and size. However, I'm not using Odroid for this project because:
+
+- Odroid is a bit too large to fit in car bodies. And there's no way we can shrink its size
+- Odroid only takes USB cameras, which are large themselves and the connectors are themselves an issue
+
+These eliminate the possibility of integrating Odroid into an elegant, compact solution. I am very interested in Jetson but I don't yet have the ability to design a carrier board for it (which is quite complicated but nevertheless doable, Connect Tech Inc. has various boards available, Ask Jun). Though I firmly believe we'll eventually switch to Jetson.
+
+This leaves us with two RPis, which are essentially the same thing. I started with the standard 3B because it doesn't require any peripherals for itself (other than power). And since it's only my second PCB I want to keep things simple.  It turns out marginally larger than the car body (I picked out a 102mm wheelbase Mini Cooper body which is quite spacious), but with the groundwork laid out with 3B we can easily make another one around CM3. (CM3 is an RPi without all connectors, google it). And it should fit right in. 
+
+So, I designed a PCB (V0.2 and later V0.3) to stack onto RPi. The PCB does not add to the space taken by RPi. It contains the following components:
+
+- An onboard Arduino Nano (in V0.3 I removed the USB connector and FTDI chip)
+- An output jack for Servo
+- An H-bridge for driving the motor, I used SI4562 MOSFET just as original Mini-z racers
+- A simple voltage divider for sensing battery voltage
+- A 5v 2A power module for RPi and the board itself
+
+pics of board
+
+You can find all schematics and board files in our Grabcad repo. 
+
+If you are working with the board it is EXTREMELY IMPORTANT that your program does not short the V_batt rail with ground. If you do so the board would be instantly destroyed. And you'll be responsible to replace broken components on the board, which is likely a $0.20 misfit, so I guess it's not that big a deal. Remember to write all pins to LOW before you configure them to a different state. If you don't know what I'm talking about, ask me before you burn your program to the board.
+
+I also did some updates to the code for the board, mostly optimization.
+
+For more info, read PCB page.
+
+I designed the chassis loosely to be compatible with Kyosho Miniz MR03. Here're some pictures
+
+pics here
+
+Issues with this car:
+
+- Camera FOV is not enough for tight turns, which is also a problem for our other cars. we may have the camera pan with front wheels or get two cameras. Or explore using two cameras (there are CSI extension boards for RPi)
+- TBD
+
+I think it would be a good direction to keep working on this platform. Focus on shrinking the size by switching to CM3 and solve the FOV problem. 
+
 
 ### How we organize our work
 Resources are scattered around three places: 
