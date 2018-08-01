@@ -8,7 +8,7 @@ The team was founded Fall 2017 with the goal of designing a super-compact autono
 ### What's our goal
 There are several criteria that may guide our work:
 
-- The car can always be smaller. Can everything fit in a standard Miniz body? A bulky hummer body, a low-profile sportswear body? If yes, then can we fit everything in a smaller scale chassis? like a d-Nano sized chassis?
+- The car can always be smaller. Can everything fit in a standard Miniz body? A bulky hummer body, or a low-profile sports car body? If yes, then can we fit everything in a smaller scale chassis? like a d-Nano sized chassis?
 - The car can always benefit from more computing power. Can we put a Jetson on there? Or, if anything available, can we put something even more powerful?
 - The car can usually benefit from more sensors. Can we put a optical flow sensor in there? Can we measure axle speed of each individual wheels? Can we measure suspension travel? A Lidar?
 
