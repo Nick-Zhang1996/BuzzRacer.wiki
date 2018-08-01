@@ -28,6 +28,7 @@ Chassis:
 
 - Kyosho Mini-z Overland
 
+![Kyosho Mini-z Overland Chassis](https://c1.staticflickr.com/1/861/41974237300_08c111a873_b.jpg)
 
 Electronics:
 
@@ -46,11 +47,12 @@ Main Drawbacks:
 
 Here's our first successful lap with the 1st prototype car [video link](https://youtube.com/edit?o=U&video_id=9B2OcMMGKPY)
 
-(add pic here)
+![First Prototype of VIP-RC team](https://c2.staticflickr.com/2/1814/41974238110_a2fd4d240a_b.jpg)
 
 #### 2nd Car (In Progress)
 Addressing the drawbacks of the 1st prototype. We want something with lower CG, no propriatory electronics, and less useless bulky parts (centerpiece on Miniz Overland was designed around battery holder and Kyosho electronics, none of which we use). We bought two Atomic AMZ 4WD chassis. Development for this car has not finish yet.
 
+![Atomic AMZ bare chassis](http://www.rcatomic.com/atomic/images/atomic/AMZ-KIT_l2.jpg)
 
 #### Nick's TB04
 This isn't really an official one. I put Same electronics on a Tamiya TB04 pro to help test code. Some software development was done with this car. If you see wheelbase / trackwidth that doesn't match our car's normal dimension, it's probably referring to this car. It's a 1/10.
@@ -65,7 +67,7 @@ Electronics:
 - PCB V0.1 (includes power module, Arduino Nano, and an MPU6050)
 - Hobby Servo and ESC
 
-(pic here)
+![TB04 Test Car](https://c1.staticflickr.com/1/928/28841812107_27bd927404_b.jpg)
 
 #### Car V1
 In Summer 2018 I started designing a car from ground up with the belief that by making everything ourselves we can fully customize the car to our specific need. There are several lessons learned from previous cars:
@@ -101,6 +103,7 @@ So, I designed a PCB (V0.2 and later V0.3) to stack onto RPi. The PCB does not a
 You can find all schematics and board files in our Grabcad repo. 
 
 If you are working with the board it is EXTREMELY IMPORTANT that your program does not short the V_batt rail with ground. If you do so the board would be instantly destroyed. And you'll be responsible to replace broken components on the board, which is likely a $0.20 misfit, so I guess it's not that big a deal. Remember to write all pins to LOW before you configure them to a different state. If you don't know what I'm talking about, ask me before you burn your program to the board.
+
 
 I also did some updates to the code for the board, mostly optimization.
 
