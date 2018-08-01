@@ -75,6 +75,8 @@ In Summer 2018 I started designing a car from ground up with the belief that by 
 - Odroid is too large to fit in any body
 - The list is shorter than I expected
 
+![An early sketch of the car](https://c1.staticflickr.com/1/931/43730237772_8ffaaec327_b.jpg)
+
 We have four SOB platforms that are candidates for this project: RPi 3B, RPi CM3, Odroid XU4, and NVDIA Jetson TX2.
 
 Odroid has been our choice and serves us well. It's a good balance between power, peripheral, and size. However, I'm not using Odroid for this project because:
@@ -94,7 +96,7 @@ So, I designed a PCB (V0.2 and later V0.3) to stack onto RPi. The PCB does not a
 - A simple voltage divider for sensing battery voltage
 - A 5v 2A power module for RPi and the board itself
 
-pics of board
+![V0.2 PCB front](https://c2.staticflickr.com/2/1771/29907842308_7934aa968d_b.jpg)
 
 You can find all schematics and board files in our Grabcad repo. 
 
@@ -106,8 +108,9 @@ For more info, read PCB page.
 
 I designed the chassis loosely to be compatible with Kyosho Miniz MR03. Here're some pictures
 
-pics here
+![Current CAD for Car V1](https://c1.staticflickr.com/1/928/41969571810_60a01d3b09_b.jpg)
 
+![Front view of the car](https://c2.staticflickr.com/2/1776/42874402765_7e0d77e988_b.jpg)
 Issues with this car:
 
 - Camera FOV is not enough for tight turns, which is also a problem for our other cars. we may have the camera pan with front wheels or get two cameras. Or explore using two cameras (there are CSI extension boards for RPi)
