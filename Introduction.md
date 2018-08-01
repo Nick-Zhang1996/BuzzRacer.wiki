@@ -1,11 +1,11 @@
 **Welcome** to the wiki page for VIP RC team.
 
-### Who are we
+## Who are we
 We are a subteam of VIP team: "[Active Safety for Autonomous and Semi-Autonomous Vehicles](http://www.vip.gatech.edu/teams/active-safety-autonomous-and-semi-autonomous-vehicles)" led by Dr. Tsiotras.
 
 The team was founded Fall 2017 with the goal of designing a super-compact autonomous vehicle with only onboard computing resources. 
 
-### What's our goal
+## What's our goal
 There are several criteria that may guide our work:
 
 - The car can always be smaller. Can everything fit in a standard Miniz body? A bulky hummer body, or a low-profile sports car body? If yes, then can we fit everything in a smaller scale chassis? like a d-Nano sized chassis?
@@ -15,7 +15,7 @@ There are several criteria that may guide our work:
 Usually the area to improve is quite clear and we don't need to look at this list. But it's good to have a goal you can get closer, but never there.
 
 
-### How are we doing it
+## How are we doing it
 
 We are currently constructing prototype cars and designing related software. The size of the car is approximately 1/28, around the size of an iPhone. 
 
@@ -23,7 +23,7 @@ Hardware wise, we are using a single board computer (Odroid XU4 / Raspberry Pi 3
 
 We've constructed several prototype cars, and they'll be briefly discussed here
 
-#### First prototype
+### First prototype
 Chassis: 
 
 - Kyosho Mini-z Overland
@@ -49,12 +49,12 @@ Here's our first successful lap with the 1st prototype car [video link](https://
 
 ![First Prototype of VIP-RC team](https://c2.staticflickr.com/2/1814/41974238110_a2fd4d240a_b.jpg)
 
-#### 2nd Car (In Progress)
+### 2nd Car (In Progress)
 Addressing the drawbacks of the 1st prototype. We want something with lower CG, no propriatory electronics, and less useless bulky parts (centerpiece on Miniz Overland was designed around battery holder and Kyosho electronics, none of which we use). We bought two Atomic AMZ 4WD chassis. Development for this car has not finish yet.
 
 ![Atomic AMZ bare chassis](http://www.rcatomic.com/atomic/images/atomic/AMZ-KIT_l2.jpg)
 
-#### Nick's TB04
+### Nick's TB04
 This isn't really an official one. I put Same electronics on a Tamiya TB04 pro to help test code. Some software development was done with this car. If you see wheelbase / trackwidth that doesn't match our car's normal dimension, it's probably referring to this car. It's a 1/10.
 
 Chassis:
@@ -69,7 +69,7 @@ Electronics:
 
 ![TB04 Test Car](https://c1.staticflickr.com/1/928/28841812107_27bd927404_b.jpg)
 
-#### Car V1
+### Car V1
 In Summer 2018 I started designing a car from ground up with the belief that by making everything ourselves we can fully customize the car to our specific need. There are several lessons learned from previous cars:
 
 - USB cameras are too large to fit inside any car body. USB connectors are also too large. 
@@ -122,7 +122,7 @@ Issues with this car:
 I think it would be a good direction to keep working on this platform. Focus on shrinking the size by switching to CM3 and solve the FOV problem. 
 
 
-### How we organize our work
+## How we organize our work
 Resources are scattered around three places: 
 1. this github : codes
 2. GrabCAD : design files for mechanical components and PCB
