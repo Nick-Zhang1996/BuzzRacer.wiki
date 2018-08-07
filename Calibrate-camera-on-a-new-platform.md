@@ -16,6 +16,22 @@ In a word, this process transform an image taken from onboard camera to one that
 Before we talk about how we organize this calibration process, let me introduce the real-world reference frame we use, commonly referred to as the car-frame(CF). This model assumes a flat ground and no suspension. The origin of CF is the center of rear axle's vertical projection on the ground. The XY plane is the ground plane. The X axis coincides with the real axle's projection on the ground, with the direction from origin to right side of the car as positive. The Y axis coincides with the vehicle centerline, with forward being the positive direction. I'm too lazy to draw a diagram, but I'm sure you can figure this out quite easily. Z axis points upward from the origin, needless to say, but we rarely use that except during mathematical derivation. If you're interested in the mathematical derivation, there're plenty of tutorials online. For our implementation, see `perspectiveCalibration.py`. 
 
 ### Detailed process
-To calculate this transformation matrix, we need to correlate points in the camera frame to points in real world ref frame(CF). We again use our beloved chessboard pattern. Go to our GrabCAD repository and find 
+To calculate this transformation matrix, we need to correlate points in the camera frame to points in real world ref frame(CF). We again use our beloved chessboard pattern. We want to put the chessboard pattern in a known offset to the car, so the coordinates of the chessboard pattern can be easily calculated.
+
+Go to our GrabCAD repository and find under `Documents\lowerHalf.dwg` and `Documents\10by8chessboardpattern.dwg` (or something like that). Print each file with 1:1 ratio. Verify this by measuring edge length of each little cube in the chessboard. They should be 2cm by 2cm. 
+
+Then, assemble the two printed sheets into one by aligning the half diamond shape near the edge of each sheet. Tape it together. You may need to cut off some paper in the process.
+
+Verify this with a ruler, but I believe the offset is 23cm from the baseline (you'll know what i'm talking about once you see the file). Put the front axle of the car directly above the horizontal baseline, in the center. You may need to adjust the pattern so that the car's camera can see the full chessboard. Make sure the chessboard fit there nicely. Note that we're talking about undistorted images, you may want to use the `undistort_pub.py` along with `rqt_image_view` to see a live, undistorted video feed. 
+
+If you do modify any parameters, don't forget to adjust corresponding constants in `perspectiveCalibration.py`. Everything is in centimeter. 
+
+It will spit out a matrix and some statistical data for your reference. Copy the matrix into the main code and verify that it's correct. 
+
+And that's all he wrote. 
+
+
+
+
 
 
