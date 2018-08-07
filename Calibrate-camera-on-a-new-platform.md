@@ -26,7 +26,9 @@ Verify this with a ruler, but I believe the offset is 23cm from the baseline (yo
 
 If you do modify any parameters, don't forget to adjust corresponding constants in `perspectiveCalibration.py`. Everything is in centimeter. 
 
-It will spit out a matrix and some statistical data for your reference. Copy the matrix into the main code and verify that it's correct. 
+It will spit out a matrix and some statistical data for your reference. Copy the matrix into the main code and verify that it's correct. The matrix will convert points on an image directly to coordinates with cm as unit. There are some parameters for cropped images, see code in `onelane.py` for more info.
+
+It should go without saying that if you modify the camera's mounting position, or the camera ifself, you need to re-do this. 
 
 And that's all he wrote. 
 
