@@ -23,8 +23,9 @@
   -[[List of all previous and current car|List of all previous and current car]]
 
 **Miscellaneous**
-  --[[ROS|ROS]]
 
-  --[[Setup Wi Fi connection in Linux CLI|Setup Wi Fi connection in Linux CLI]]
+  -[[ROS|ROS]]
 
-  --[[FAQ|FAQ]]
+  -[[Setup Wi Fi connection in Linux CLI|Setup Wi Fi connection in Linux CLI]]
+
+  -[[FAQ|FAQ]]
